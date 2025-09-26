@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "wunderground-pws": "^1.3.2"
+  }
+}
